@@ -25,7 +25,7 @@ webtechnologie/
 │  └─ form/
 │     ├─ index.html
 │     ├─ css/
-│     └─ images/
+│     └─ assets/
 ```
 
 ## Oefeningen
