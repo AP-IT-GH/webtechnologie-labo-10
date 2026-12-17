@@ -6,7 +6,7 @@ Je maakt een eenvoudige webpagina met een HTML-bestand en een apart CSS-bestand.
 
 * Voeg de basisstructuur van een HTML-pagina toe met een `<head>` en `<body>`-sectie.
 * Voeg een titel toe aan de pagina: "Interactieve buttons".
-* Voeg drie knoppen toe binnen de `<body>`-sectie en geef ze een unieke `id`:
+* Voeg drie knoppen toe binnen de `<body>`-sectie en geef ze een unieke `id`: `button1`, `button2` en `button3`.
 
 **CSS bestand aanmaken**
 * Denk eraan `normalize.css` toe te passen. Zet het op de juiste plaats en verwijs ernaar in je HTML-pagina.
